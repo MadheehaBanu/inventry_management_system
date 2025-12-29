@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|d:\\my documents\\bict_hons\\second-year\\1_semester\\advanced computer programming\\z_acp_project\\group_3\\group_3\\acp_project_group3\\acp_project\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\acp_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E5E3E930-CCDB-44E3-861A-1F4206C99C6A}|Acp_Project\\Acp_Project.csproj|solutionrelative:acp_project\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Program.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Program.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Program.cs",
+              "RelativeToolTip": "Acp_Project\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-06T15:19:14.843Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{007a3a6b-b5b2-454d-a2bd-cf929f989be2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form5.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form5.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form5.cs",
+              "RelativeToolTip": "Acp_Project\\Form5.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwC4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:26:07.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form8.cs",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form8.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form8.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form8.cs",
+              "RelativeToolTip": "Acp_Project\\Form8.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwD8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:16:08.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form8.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form8.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form8.cs",
+              "ToolTip": "D:\\My documents\\my projects\\4\\Acp_Project_Group3\\Acp_Project\\Form8.cs [Design]*",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\my projects\\4\\Acp_Project_Group3\\Acp_Project\\Form8.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:17.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form6.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form6.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form6.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:13.444Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form5.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form5.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form5.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:11.084Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form4.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form4.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form4.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:08.847Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form3.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form3.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form3.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:05.41Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form7.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form7.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form7.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form7.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form7.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T04:55:07.67Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form2.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form2.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form2.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:03.478Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form1.cs",
+              "RelativeDocumentMoniker": "Acp_Project\\Form1.cs",
+              "ToolTip": "D:\\My documents\\BICT_Hons\\Second-Year\\1_Semester\\Advanced Computer Programming\\z_ACP_Project\\Group_3\\Group_3\\Acp_Project_Group3\\Acp_Project\\Form1.cs [Design]",
+              "RelativeToolTip": "Acp_Project\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-11T05:15:01.355Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
